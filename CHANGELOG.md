@@ -1,4 +1,11 @@
 # Change Log
+=========
+09-12-2026 *(1.37.0)*
+-----------------------------
+- feat(made-by): aumenta dimensione logo a 25px (Refs: Rich. 2026/726)
+- fix posizionamento `made by`
+- feat(made-by): aggiunge il parametro `madeBy` nel body della richiesta (Refs: Rich. 2026/726)
+- feat(logo-sinapsi)!: aggiunge dicitura con logo Sinapsi di default (Refs: Rich. 2026/726)
 
 1.36.0 28/10/2026
 -----------------------------
